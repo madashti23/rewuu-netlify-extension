@@ -5,6 +5,7 @@
   "description": "Rewuu Feedback Forms: a Netlify Extension that adds a script-free feedback link to a site.",
   "license": "MIT",
   "type": "module",
+  "main": "./src/index.ts",
   "engines": {
     "node": ">=20"
   },

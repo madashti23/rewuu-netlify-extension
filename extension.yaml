@@ -1,11 +1,7 @@
-slug: rewuu-feedback-forms
-name: Rewuu Feedback Forms
-description: Adds a script-free feedback link to your site that opens a Rewuu form.
-developer: Rewuu
-version: 1.0.0
-scopes: []
-
 config:
+  name: Rewuu Feedback Forms
+  slug: 2ne8ozls-rewuu-feedback-forms
+  description: Adds a script-free feedback link to your site that opens a Rewuu form.
   fields:
     - name: formUrl
       label: Feedback form URL
@@ -27,3 +23,10 @@ config:
       type: string
       default: rewuu-feedback.html
       description: File name written into the publish directory.
+
+slug: rewuu-feedback-forms
+name: Rewuu Feedback Forms
+description: Adds a script-free feedback link to your site that opens a Rewuu form.
+developer: Rewuu
+version: 1.0.0
+scopes: []

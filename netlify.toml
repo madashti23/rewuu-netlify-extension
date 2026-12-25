@@ -1,16 +1,17 @@
 # Netlify configuration for the Rewuu Feedback Forms extension repository.
 
 [build]
-  publish = "public"
+  command = "netlify-extension build"
+  publish = ".ntli/site/static"
 
 [build.environment]
   NODE_VERSION = "20"
 
-[[headers]]
-  for = "/*"
-  [headers.values]
-    X-Content-Type-Options = "nosniff"
-    Referrer-Policy = "strict-origin-when-cross-origin"
-
 [dev]
-  publish = "public"
+  command = "netlify-extension dev"
+
+[functions]
+  directory = "src/endpoints"
+
+[[plugins]]
+  package = "@netlify/netlify-plugin-netlify-extension"
