@@ -18,6 +18,7 @@
     "@netlify/sdk": "^5.0.6"
   },
   "devDependencies": {
+    "@netlify/netlify-plugin-netlify-extension": "^1.2.4",
     "@types/node": "^22.10.0",
     "typescript": "^5.4.0"
   }
