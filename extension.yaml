@@ -1,0 +1,29 @@
+slug: rewuu-feedback-forms
+name: Rewuu Feedback Forms
+description: Adds a script-free feedback link to your site that opens a Rewuu form.
+developer: Rewuu
+version: 1.0.0
+scopes: []
+
+config:
+  fields:
+    - name: formUrl
+      label: Feedback form URL
+      type: string
+      required: true
+      description: Paste your Rewuu form link. It must start with https://rewuu.com/f/
+      placeholder: https://rewuu.com/f/your-form
+    - name: label
+      label: Link label
+      type: string
+      default: Share feedback
+      description: Text shown on the feedback link.
+    - name: newTab
+      label: Open in a new tab
+      type: boolean
+      default: true
+    - name: outputPath
+      label: Output file
+      type: string
+      default: rewuu-feedback.html
+      description: File name written into the publish directory.

@@ -1,0 +1,22 @@
+{
+  "name": "rewuu-netlify-extension",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Rewuu Feedback Forms: a Netlify Extension that adds a script-free feedback link to a site.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc --noEmit",
+    "test": "node --test",
+    "scan:wording": "node scripts/wording-scan.mjs"
+  },
+  "dependencies": {
+    "@netlify/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  }
+}
