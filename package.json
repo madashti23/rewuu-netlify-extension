@@ -14,9 +14,10 @@
     "scan:wording": "node scripts/wording-scan.mjs"
   },
   "dependencies": {
-    "@netlify/sdk": "^1.0.0"
+    "@netlify/sdk": "^5.0.6"
   },
   "devDependencies": {
+    "@types/node": "^22.10.0",
     "typescript": "^5.4.0"
   }
 }

@@ -25,8 +25,8 @@ const extension = new NetlifyExtension();
  * feedback link/button fragment into the publish directory. No client-side
  * tracking code is added by this extension.
  */
-extension.addBuildEventHandler("onPreBuild", async ({ inputs, netlifyConfig, utils }) => {
-  const config = (inputs ?? {}) as RewuuConfig;
+extension.addBuildEventHandler("onPreBuild", async ({ buildConfig, netlifyConfig, utils }) => {
+  const config = (buildConfig ?? {}) as RewuuConfig;
   const result = validateFormUrl(config.formUrl);
 
   if (!result.ok) {
